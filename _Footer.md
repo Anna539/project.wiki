@@ -1,6 +1,6 @@
 # Анализ
-## Проект: Пульт дистанционного управления автомобилем.
-Описание:  Программируемый пульт дистанционного управления автомобилем позволит выполнять запуск, открывать и закрывать окна и двери,и т.д. 
+## Проект: Онлайн школа репетиторов. 
+Описание:  Онлайн-школа репетиторов это платформа, с четким расписанием(занятия проходят каждый час) и большим выбором педагогов, которая позволит ученикам с разными часовыми поясами выбирать удобное время и приступать к занятию в тот же час.  
 ## 1) Особенности выявления и анализа требований к ПП. Коэффициент: 0.5
 ![](https://private-user-images.githubusercontent.com/144238138/297284202-596d3028-1014-4493-8ac3-199591490ad8.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MDU0Nzg4NzIsIm5iZiI6MTcwNTQ3ODU3MiwicGF0aCI6Ii8xNDQyMzgxMzgvMjk3Mjg0MjAyLTU5NmQzMDI4LTEwMTQtNDQ5My04YWMzLTE5OTU5MTQ5MGFkOC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQwMTE3JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MDExN1QwODAyNTJaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1hZjM0NWM1YTM3NGFhYWI0NWVlYzIxNTZlYjkzOWNlZWFiMzQ3NTMxMjU5MDQ3MDBjZmFlMjM2OWUwM2JiYWNhJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZhY3Rvcl9pZD0wJmtleV9pZD0wJnJlcG9faWQ9MCJ9.qDWQWZFJGot43nI9auRFmgtvWFXvOgM2cKhTv-GIf6I)
 ## 2) Квалификация команды разработчиков. Коэффициент: 0.8
